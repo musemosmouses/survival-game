@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EMBERFALL — Survive the Long Night</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0d14; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #22331f;
+    image-rendering: pixelated; cursor: crosshair; }
+  #note { color: #8a93a8; font: 12px sans-serif; text-align: center;
+    padding: 8px 0 0 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="note">EMBERFALL — a survival game. WASD move, mouse aim, click / Space attack,
+    E gather, Q eat, B build, C cook, F feed the fire. No network, no libraries.
+    Add ?shot=day|night|build|fight&amp;seed=7 to stage a screenshot.</div>
+</div>
+<script src="js/world.js"></script>
+<script src="js/player.js"></script>
+<script src="js/wolves.js"></script>
+<script src="js/gather.js"></script>
+<script src="js/craft.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
